@@ -1,0 +1,23 @@
+.Screen{
+    background-color: black;
+    color: white;
+    text-align: right;
+    height: auto;
+    justify-content: center;
+    size: 15px;
+}
+
+table{
+    height: 200px;
+    width: auto;
+    border-collapse: collapse;
+}
+button{
+    width: 50px;
+    height: 30px;
+    padding: 0;
+}
+
+#button_AC, #button_Iq{
+    width: 105px;
+}
